@@ -1,0 +1,103 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+        }
+        .container{
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            gap: 2em;
+            padding: 1em;
+            background-color: azure;
+        }
+        .header, .footer{
+            background: #1e90ff;
+            height: 100px;
+            padding: 1em;
+            color: white;
+            width: 100%;
+            border-radius: 1em;
+            box-shadow: 0 4px 0 #0077ea;
+            
+        }
+        .footer{
+            background: #4169e1;
+            box-shadow: 0 4px 0 #1d44b8;
+        }
+        .sidebar{
+            background:#ff6347;
+            width: 250px;
+            border-radius: 1em;
+            box-shadow: 0 4px 0 #e02200;
+            color:white;
+            padding: 1em;
+            box-shadow: 0 4px 0 #c05237;
+        }
+        .main{
+            background: #3cb371;
+            color: white;
+            flex-grow: 1;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-content: flex-start;
+            padding: 1em;
+            border-radius: 1em;
+            box-shadow: 0 4px 0 #2f8d59;
+        }
+        .content{
+            display: flex;
+            gap: 2em;
+            flex-grow: 1;
+        }
+        
+        .item{
+            background: #2f8d59;
+            display:flex;
+            height: 120px;
+            width: 120px;
+            align-items: center;
+            justify-content: center;
+            margin: 0.5em;
+            font-size: 2em;
+            border-radius: 10px;
+            box-shadow: 0 4px 0 #226741;
+        }   
+    </style>
+</head>
+
+
+<body>
+    <div class = "container">
+        <div class = "header"> header</div>
+        <div class = "content">
+            
+            <div class = "main"> main
+
+                <div class = "item" id = "item1"> item1</div>
+                <div class = "item" id = "item2"> item2</div>
+                <div class = "item" id = "item3"> item3</div>
+                <div class = "item" id = "item4"> item4</div>
+                <div class = "item" id = "item5"> item5</div>
+                <div class = "item" id = "item6"> item6</div>
+                <div class = "item" id = "item7"> item7</div>
+                <div class = "item" id = "item8"> item8</div>
+                <div class = "item" id = "item9"> item9</div>
+                <div class = "item" id = "item10"> item10</div>
+            </div>
+            <div class = "sidebar"> sidebar</div>
+        </div>
+        
+        <div class = "footer"> footer</div>
+    </div>
+</body>
+</html>
